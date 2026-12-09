@@ -39,9 +39,6 @@ My goal is to become a skilled ASIC Design Engineer and contribute to building i
 
 ## Tools & Technologies
 
-
-## Tools & Technologies
-
 ### Hardware Description Languages
 ![Verilog](https://img.shields.io/badge/Verilog-HDL-blue)
 
