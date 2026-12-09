@@ -40,7 +40,7 @@ My goal is to become a skilled ASIC Design Engineer and contribute to building i
 ## Tools & Technologies
 
 ### Hardware Description Languages
-![Verilog](https://img.shields.io/badge/Verilog-HDL-blue)
+![Verilog](https://img.shields.io/badge/Verilog-HDL-blue?style=for-the-badge)
 
 ### Programming
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -95,6 +95,9 @@ I believe in learning by building, experimenting and understanding concepts from
 
 ## Let's Connect!
 
-- LinkedIn: [linkedin.com/in/kaveri-g-bhat-6871b1257]
-- Email: [kaverigbhatt@gmail.com]
+
+## Let's Connect!
+
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/kaveri-g-bhat-6871b1257/)
+- Email: [kaverigbhatt@gmail.com](mailto:kaverigbhatt@gmail.com)
 
