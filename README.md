@@ -39,15 +39,21 @@ My goal is to become a skilled ASIC Design Engineer and contribute to building i
 
 ## Tools & Technologies
 
-**HDL & Programming**
-- Verilog HDL
-- Python
 
-**EDA & Simulation Tools**
-- Cadence Virtuoso
-- QuestaSim
-- LTspice
-- TCAD
+## Tools & Technologies
+
+### Hardware Description Languages
+![Verilog](https://img.shields.io/badge/Verilog-HDL-blue)
+
+### Programming
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### EDA & Simulation Tools
+![Cadence](https://img.shields.io/badge/Cadence-Virtuoso-red?style=for-the-badge)
+![QuestaSim](https://img.shields.io/badge/QuestaSim-Simulation-blue?style=for-the-badge)
+![LTspice](https://img.shields.io/badge/LTspice-Circuit_Simulation-green?style=for-the-badge)
+![TCAD](https://img.shields.io/badge/TCAD-Device_Modelling-orange?style=for-the-badge)
+
 
 ---
 
