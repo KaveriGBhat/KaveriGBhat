@@ -95,9 +95,6 @@ I believe in learning by building, experimenting and understanding concepts from
 
 ## Let's Connect!
 
-
-## Let's Connect!
-
 - LinkedIn: [Connect with me](https://www.linkedin.com/in/kaveri-g-bhat-6871b1257/)
 - Email: [kaverigbhatt@gmail.com](mailto:kaverigbhatt@gmail.com)
 
